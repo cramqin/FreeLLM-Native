@@ -6,6 +6,14 @@
 
 > **Alternative Version**: This is an independent, community-driven native app. It is designed as an advanced alternative to the [official Play Store version](https://play.google.com/store/apps/details?id=co.freellmapi.app) by [Tashfeen Ahmed](https://github.com/tashfeenahmed), offering deep technical control and a built-in Node.js backend.
 
+| Dashboard | Server Logs | Providers & Models |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/a7c0191f.jpg" width="280" /> | <img src="docs/screenshots/ec903d08.jpg" width="280" /> | <img src="docs/screenshots/20e37b89.jpg" width="280" /> |
+
+| Model History | Analytics | Settings | Quick Tile |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/screenshots/59f844f2.jpg" width="280" /> | <img src="docs/screenshots/a491af5c.jpg" width="280" /> | <img src="docs/screenshots/209a8128.jpg" width="280" /> | <img src="docs/screenshots/2a0bba4e.jpg" width="280" /> |
+
 ## 📱 Features
 
 - **Native Dashboard**: Fluid, HyperOS-inspired UI built with the [Miuix](https://github.com/compose-miuix-ui/miuix) framework for monitoring server health and model availability.
