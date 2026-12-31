@@ -125,6 +125,7 @@ object AppPreferences {
     private const val KEY_UPDATE_AVAILABLE = "update_available"
     private const val KEY_UPDATE_REMOTE_COMMIT = "update_remote_commit"
     private const val KEY_UPDATE_BRANCH = "update_branch"
+    private const val KEY_UPDATE_LOCAL_COMMIT = "update_local_commit"
 
     fun isUpdateAvailable(context: Context): Boolean {
         val prefs = context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
@@ -141,13 +142,19 @@ object AppPreferences {
         return prefs.getString(KEY_UPDATE_BRANCH, null)
     }
 
-    fun setUpdateAvailable(context: Context, available: Boolean, remoteCommit: String?, branch: String? = null) {
+    fun getUpdateLocalCommit(context: Context): String? {
+        val prefs = context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
+        return prefs.getString(KEY_UPDATE_LOCAL_COMMIT, null)
+    }
+
+    fun setUpdateAvailable(context: Context, available: Boolean, remoteCommit: String?, branch: String? = null, localCommit: String? = null) {
         val prefs = context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
         try {
             val editor = prefs.edit()
             editor.putBoolean(KEY_UPDATE_AVAILABLE, available)
             if (remoteCommit != null) editor.putString(KEY_UPDATE_REMOTE_COMMIT, remoteCommit) else editor.remove(KEY_UPDATE_REMOTE_COMMIT)
             if (branch != null) editor.putString(KEY_UPDATE_BRANCH, branch) else editor.remove(KEY_UPDATE_BRANCH)
+            if (localCommit != null) editor.putString(KEY_UPDATE_LOCAL_COMMIT, localCommit) else editor.remove(KEY_UPDATE_LOCAL_COMMIT)
             editor.apply()
         } catch (e: Exception) {
             android.util.Log.e("FreeLLMAPI", "AppPreferences.setUpdateAvailable failed: ${e.message}")

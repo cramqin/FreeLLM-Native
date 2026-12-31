@@ -88,7 +88,7 @@ object GitManager {
 
             val git = Git(repository)
             val branch = repository.branch
-            val commitId = repository.resolve("HEAD")?.name?.take(7) ?: "unknown"
+            val commitId = resolveHeadCommit(repository, branch)
 
             git.close()
             repository.close()
@@ -446,7 +446,7 @@ object GitManager {
 
             val git = Git(repository)
             val branch = repository.branch ?: "main"
-            val localObjectId = repository.resolve("HEAD")
+            val localObjectId = resolveHeadObjectId(repository, branch)
             val localCommit = localObjectId?.name?.take(7) ?: "unknown"
 
             val remoteConfig = repository.config.getString("remote", "origin", "url") ?: ""
@@ -743,7 +743,32 @@ object GitManager {
 
 }
 /**
- * Tests whether .git/config inside [gitDir] is actually readable by opening it.
+     * Resolves the commit that HEAD currently points at, with fallbacks for the
+     * cases where [Repository.resolve] does not peel the symbolic HEAD ref:
+     * branch head, then a direct ref lookup. Returns null when nothing resolves.
+     */
+    private fun resolveHeadObjectId(
+        repository: Repository,
+        branch: String?
+    ): org.eclipse.jgit.lib.ObjectId? {
+        repository.resolve("HEAD")?.let { return it }
+        branch?.let { b ->
+            repository.resolve("refs/heads/$b")?.let { return it }
+            repository.findRef("refs/heads/$b")?.objectId?.let { return it }
+        }
+        return null
+    }
+
+    /** Convenience wrapper returning the short (7-char) commit id or "unknown". */
+    private fun resolveHeadCommit(
+        repository: Repository,
+        branch: String?
+    ): String {
+        return resolveHeadObjectId(repository, branch)?.name?.take(7) ?: "unknown"
+    }
+
+    /**
+     * Tests whether .git/config inside [gitDir] is actually readable by opening it.
  * (File.canRead() alone is insufficient under Android scoped storage.)
  */
 internal fun testGitReadable(gitDir: File): Boolean {

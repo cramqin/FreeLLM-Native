@@ -489,9 +489,10 @@ class FreeLLMServerService : Service() {
             com.cramqin.freellmnative.ui.state.AppPreferences.setLastUpdateCheckTimestamp(context, now)
             val remoteCommit = result?.remoteCommit.takeIf { result?.hasUpdate == true }
             val branch = result?.branch.takeIf { result?.hasUpdate == true }
+            val localCommit = result?.localCommit?.takeIf { result?.hasUpdate == true && it != "unknown" }
             setUpdateAvailable(remoteCommit)
             val hasUpdate = result?.hasUpdate == true
-            com.cramqin.freellmnative.ui.state.AppPreferences.setUpdateAvailable(context, hasUpdate, remoteCommit, branch)
+            com.cramqin.freellmnative.ui.state.AppPreferences.setUpdateAvailable(context, hasUpdate, remoteCommit, branch, localCommit)
             if (hasUpdate) {
                 showUpdateNotification(context, result)
             } else {
