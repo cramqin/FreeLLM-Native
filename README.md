@@ -8,11 +8,11 @@
 
 | Dashboard | Server Logs | Providers & Models |
 | :---: | :---: | :---: |
-| <img src="docs/screenshots/a7c0191f.jpg" width="280" /> | <img src="docs/screenshots/ec903d08.jpg" width="280" /> | <img src="docs/screenshots/20e37b89.jpg" width="280" /> |
+| <img src="docs/screenshots/a7c0191f.jpg" width="280" /> | <img src="docs/screenshots/2a0bba4e.jpg" width="280" /> | <img src="docs/screenshots/59f844f2.jpg" width="280" /> |
 
-| Model History | Analytics | Settings | Quick Tile |
+| Model History | Analytics | Settings | Dashboard (Live) |
 | :---: | :---: | :---: | :---: |
-| <img src="docs/screenshots/59f844f2.jpg" width="280" /> | <img src="docs/screenshots/a491af5c.jpg" width="280" /> | <img src="docs/screenshots/209a8128.jpg" width="280" /> | <img src="docs/screenshots/2a0bba4e.jpg" width="280" /> |
+| <img src="docs/screenshots/209a8128.jpg" width="280" /> | <img src="docs/screenshots/20e37b89.jpg" width="280" /> | <img src="docs/screenshots/ec903d08.jpg" width="280" /> | <img src="docs/screenshots/a491af5c.jpg" width="280" /> |
 
 ## 📱 Features
 
