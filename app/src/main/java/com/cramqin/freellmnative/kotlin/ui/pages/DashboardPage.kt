@@ -769,6 +769,12 @@ fun DashboardPage(
                                             if (res.success) {
                                                 onShowSnackbar("Repository cloned successfully.")
                                                 repoCloned = File(dest, "package.json").exists()
+                                                if (repoCloned) {
+                                                    // Persist selection so startServer() can locate the workspace on restart.
+                                                    RepositoryManager.saveRepoSelection(context, null, dest.absolutePath)
+                                                    savedPath = dest.absolutePath
+                                                    savedUri = null
+                                                }
                                             } else {
                                                 onShowSnackbar("Clone failed: ${res.message}")
                                             }
