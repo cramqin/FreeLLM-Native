@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">FreeLLM-Native</string>
+    <string name="quick_tile_label">FreeLLM-Native</string>
+    <string name="quick_tile_active">Running</string>
+    <string name="quick_tile_inactive">Stopped</string>
+    <string name="quick_tile_setup_needed">Setup Needed</string>
+    <string name="server_starting">FreeLLM-Native is starting…</string>
+    <string name="action_stop_server">Stop</string>
+    <string name="action_open_manager">Open Manager</string>
+    <string name="action_install_deps">Install Deps</string>
+    <string name="action_update_repo">Update</string>
+    <string name="notification_channel_name">FreeLLM-Native Server Service</string>
+    <string name="notification_channel_desc">Persistent notification keeping the FreeLLM-Native background server active</string>
+</resources>

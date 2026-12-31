@@ -1,0 +1,42 @@
+name: Sync GitHub References (Miuix)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  models: read
+
+jobs:
+  sync-miuix:
+    name: Sync Miuix Reference & Update MIUIX.md
+    if: github.repository == 'cramqin/FreeLLM-Native'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run Miuix Sync & Changelog Generator
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 github_references/sync_miuix.py
+
+      - name: Commit and Push if Reference Changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add github_references/
+          if git diff --cached --quiet; then
+            echo "No upstream changes in compose-miuix-ui/miuix."
+          else
+            UPSTREAM_SHA=$(head -c 7 github_references/miuix/.upstream_sha)
+            git commit -m "chore(references): sync miuix upstream ($UPSTREAM_SHA) and update MIUIX.md [skip ci]"
+            git push origin HEAD:master
+          fi

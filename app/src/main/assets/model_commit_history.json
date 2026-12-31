@@ -1,0 +1,419 @@
+[
+  {
+    "sha": "d05c6c3",
+    "date": "2026-11-21",
+    "status": "Added",
+    "message": "Add native Puter and specialist/media adapters for the November 21 catalog (#2042)",
+    "url": "https://github.com/tashfeenahmed/freellmapi/commit/d05c6c334f1d4e3ce2649feabc76084017097d0d",
+    "model": "Puter",
+    "models": [
+      "Puter"
+    ]
+  },
+  {
+    "sha": "a773d8e",
+    "date": "2026-11-20",
+    "status": "Added",
+    "message": "feat(providers): add cheapllm.shop (free DeepSeek V4.1 Flash during the beta) (#1863)",
+    "url": "https://github.com/tashfeenahmed/freellmapi/commit/a773d8ef44f824c15826c64369d096a962953d06",
+    "model": "CheapLLM",
+    "models": [
+      "CheapLLM"
+    ]
+  },
+  {
+    "sha": "0ea8ab9",
+    "date": "2026-11-17",
+    "status": "Added",
+    "message": "Add promo-only Meldport chat and OVHcloud Solaria transcription (#1989)",
+    "url": "https://github.com/tashfeenahmed/freellmapi/commit/0ea8ab9279891be998899adbe342f62a39e59a91",
+    "model": "Meldport",
+    "models": [
+      "Meldport"
+    ]
+  },
+  {
+    "sha": "ca0a274",
+    "date": "2026-11-17",
+    "status": "Added",
+    "message": "Add SpeechFlow transcription and native embedding routes (#1983)",
+    "url": "https://github.com/tashfeenahmed/freellmapi/commit/ca0a2741bad71fe6ca8b4f0e09ae6b918937d2fe",
+    "model": "SpeechFlow",
+    "models": [
+      "SpeechFlow"
+    ]
+  },
+  {
+    "sha": "b8a3436",
+    "date": "2026-11-15",
+    "status": "Added",
+    "message": "feat(media): support tested renewable SilvR, Ink 2 and ElectronHub routes (#1950)",
+    "url": "https://github.com/tashfeenahmed/freellmapi/commit/b8a3436e17ab21faa4cfa89384aca69fae1e1501",
+    "model": "SilvR, ElectronHub",
+    "models": [
+      "SilvR",
+      "ElectronHub"
+    ]
+  },
+  {
+    "sha": "730ba79",
+    "date": "2026-11-14",
+    "status": "Added",
+    "message": "feat: add Typecast, Cartesia and SilvR free-tier adapters (#1938)",
+    "url": "https://github.com/tashfeenahmed/freellmapi/commit/730ba7942a7acbfe2d30b20f6f9b6efcd8b5ae04",
+    "model": "Typecast, Cartesia, SilvR",
+    "models": [
+      "Typecast",
+      "Cartesia",
+      "SilvR"
+    ]
+  },
+  {
+    "sha": "2a7205a",
+    "date": "2026-11-12",
+    "status": "Added",
+    "message": "feat(providers): add Zro daily-free chat support (#1917)",
+    "url": "https://github.com/tashfeenahmed/freellmapi/commit/2a7205ae710e262976f8956f2723486c7ba13051",
+    "model": "Zro",
+    "models": [
+      "Zro"
+    ]
+  },
+  {
+    "sha": "4c8c2f8",
+    "date": "2026-11-10",
+    "status": "Added",
+    "message": "feat(providers): add PowerTokens and release v0.16.24 (#1659)",
+    "url": "https://github.com/tashfeenahmed/freellmapi/commit/4c8c2f834b587b6acc3f00698ad8f6468bea1aa2",
+    "model": "PowerTokens",
+    "models": [
+      "PowerTokens"
+    ]
+  },
+  {
+    "sha": "8b4c7a3",
+    "date": "2026-11-09",
+    "status": "Added",
+    "message": "feat(audio): support Groq Orpheus speech and release v0.16.23 (#1856)",
+    "url": "https://github.com/tashfeenahmed/freellmapi/commit/8b4c7a36e3e147bb5add2a5ba4fd95dd6f5120d3",
+    "model": "Groq Orpheus",
+    "models": [
+      "Groq Orpheus"
+    ]
+  },
+  {
+    "sha": "b6add3e",
+    "date": "2026-11-08",
+    "status": "Added",
+    "message": "feat(rime): add native TTS and transcription support (#1842)",
+    "url": "https://github.com/tashfeenahmed/freellmapi/commit/b6add3e415bebe6ce93fd42cc8de8581d66ca89d",
+    "model": "Rime",
+    "models": [
+      "Rime"
+    ]
+  },
+  {
+    "sha": "a7ae33f",
+    "date": "2026-11-07",
+    "status": "Added",
+    "message": "feat(providers): add Varosity native media adapter (#1835)",
+    "url": "https://github.com/tashfeenahmed/freellmapi/commit/a7ae33f940325763be5183fcc7a5b4b8da549a3f",
+    "model": "Varosity",
+    "models": [
+      "Varosity"
+    ]
+  },
+  {
+    "sha": "a765f67",
+    "date": "2026-11-06",
+    "status": "Added",
+    "message": "feat(freemodel): add personal BYOK chat adapter (#1830)",
+    "url": "https://github.com/tashfeenahmed/freellmapi/commit/a765f678710cbf610f9830c044dc3c8d3c7a35a3",
+    "model": "Freemodel",
+    "models": [
+      "Freemodel"
+    ]
+  },
+  {
+    "sha": "5c58e9d",
+    "date": "2026-11-04",
+    "status": "Added",
+    "message": "feat: add FreeInference chat and embeddings support (#1816)",
+    "url": "https://github.com/tashfeenahmed/freellmapi/commit/5c58e9ddfb2a37558c7770dcca77efd6b44ace53",
+    "model": "FreeInference",
+    "models": [
+      "FreeInference"
+    ]
+  },
+  {
+    "sha": "741d030",
+    "date": "2026-11-02",
+    "status": "Added",
+    "message": "feat: support NovAI free chat and prepare v0.16.17 (#1807)",
+    "url": "https://github.com/tashfeenahmed/freellmapi/commit/741d03094398facceb1b6019a838f806e4d9f7f9",
+    "model": "NovAI",
+    "models": [
+      "NovAI"
+    ]
+  },
+  {
+    "sha": "23b246b",
+    "date": "2026-11-01",
+    "status": "Added",
+    "message": "feat(media): add NovAI video and renewable audio adapters (#1797)",
+    "url": "https://github.com/tashfeenahmed/freellmapi/commit/23b246bfeec11325aa583dd815795106ff34d129",
+    "model": "NovAI",
+    "models": [
+      "NovAI"
+    ]
+  },
+  {
+    "sha": "442d6d6",
+    "date": "2026-10-31",
+    "status": "Added",
+    "message": "feat: add nabh.cloud provider with monthly-free catalog support (#1788)",
+    "url": "https://github.com/tashfeenahmed/freellmapi/commit/442d6d634f1eaa964cd570036f8ea68f636064d4",
+    "model": "nabh.cloud",
+    "models": [
+      "nabh.cloud"
+    ]
+  },
+  {
+    "sha": "7276e8e",
+    "date": "2026-10-30",
+    "status": "Added",
+    "message": "fix: support BeatAPI chat completions (#1733)",
+    "url": "https://github.com/tashfeenahmed/freellmapi/commit/7276e8e139d198ac1eafa1f7270e3b62b6420008",
+    "model": "BeatAPI",
+    "models": [
+      "BeatAPI"
+    ]
+  },
+  {
+    "sha": "3977a06",
+    "date": "2026-10-30",
+    "status": "Added",
+    "message": "feat(providers): add project-scoped JamAI Base chat and embeddings (#1764)",
+    "url": "https://github.com/tashfeenahmed/freellmapi/commit/3977a064edf91208568cc59c4832262068a1f660",
+    "model": "JamAI",
+    "models": [
+      "JamAI"
+    ]
+  },
+  {
+    "sha": "22b7ec7",
+    "date": "2026-10-25",
+    "status": "Added",
+    "message": "feat: add Kenari free routes and Mistral transcription (#1703)",
+    "url": "https://github.com/tashfeenahmed/freellmapi/commit/22b7ec74a09892d3efdb9107ec3e74c764dd71a1",
+    "model": "Kenari",
+    "models": [
+      "Kenari"
+    ]
+  },
+  {
+    "sha": "2359d30",
+    "date": "2026-10-22",
+    "status": "Added",
+    "message": "feat(providers): add IteraCompute free OpenAI-compatible gateway (#1649) (#1655)",
+    "url": "https://github.com/tashfeenahmed/freellmapi/commit/2359d30bc2d72347dcea4276ada38ebef204d7ca",
+    "model": "IteraCompute",
+    "models": [
+      "IteraCompute"
+    ]
+  },
+  {
+    "sha": "215cd91",
+    "date": "2026-10-21",
+    "status": "Added",
+    "message": "feat(providers): add onomeo free OpenAI-compatible gateway (#1460) (#1610)",
+    "url": "https://github.com/tashfeenahmed/freellmapi/commit/215cd91e5b9abd306087a4cd80f7b98e1f19548b",
+    "model": "Onomeo",
+    "models": [
+      "Onomeo"
+    ]
+  },
+  {
+    "sha": "8dc8ec4",
+    "date": "2026-10-19",
+    "status": "Removed",
+    "message": "fix(providers): remove the Auray provider (#1583) (#1590)",
+    "url": "https://github.com/tashfeenahmed/freellmapi/commit/8dc8ec458e48281f2a0463cb450ed550157ba0b7",
+    "model": "Auray",
+    "models": [
+      "Auray"
+    ]
+  },
+  {
+    "sha": "9b30456",
+    "date": "2026-10-18",
+    "status": "Added",
+    "message": "feat(providers): add APINex free chat and decision adapter (#1578)",
+    "url": "https://github.com/tashfeenahmed/freellmapi/commit/9b3045673a5968c6ad2761505fbe75ccec83f8af",
+    "model": "APINex",
+    "models": [
+      "APINex"
+    ]
+  },
+  {
+    "sha": "cece2df",
+    "date": "2026-10-17",
+    "status": "Removed",
+    "message": "fix(providers): remove the retired GitHub Models provider (#1557) (#1560)",
+    "url": "https://github.com/tashfeenahmed/freellmapi/commit/cece2df2af963b53e27f84a13277e941ea8d1c2f",
+    "model": "GitHub Models",
+    "models": [
+      "GitHub Models"
+    ]
+  },
+  {
+    "sha": "1b80dc3",
+    "date": "2026-10-15",
+    "status": "Added",
+    "message": "feat: support catalog-managed LLMTR embeddings (#1531)",
+    "url": "https://github.com/tashfeenahmed/freellmapi/commit/1b80dc3fafe38d383308996cb30b944dbe267691",
+    "model": "LLMTR",
+    "models": [
+      "LLMTR"
+    ]
+  },
+  {
+    "sha": "5a3abac",
+    "date": "2026-10-15",
+    "status": "Added",
+    "message": "feat(providers): add Auray and preserve native Gemini TTS WAV (#1518)",
+    "url": "https://github.com/tashfeenahmed/freellmapi/commit/5a3abac8b4286cdfdc6dd53f1b99290cc804be2d",
+    "model": "Auray",
+    "models": [
+      "Auray"
+    ]
+  },
+  {
+    "sha": "73a24de",
+    "date": "2026-10-12",
+    "status": "Added",
+    "message": "feat(embeddings): support verified Inferbase catalog routes (#1483)",
+    "url": "https://github.com/tashfeenahmed/freellmapi/commit/73a24de33c9f4735ea3dfa05cc8705285cbfa2cf",
+    "model": "Inferbase",
+    "models": [
+      "Inferbase"
+    ]
+  },
+  {
+    "sha": "65ec96d",
+    "date": "2026-10-11",
+    "status": "Added",
+    "message": "feat(providers): add Free.ai Kokoro speech adapter (#1467)",
+    "url": "https://github.com/tashfeenahmed/freellmapi/commit/65ec96df6450224a95a0eabfff8b41b394b2396f",
+    "model": "Free.ai Kokoro",
+    "models": [
+      "Free.ai Kokoro"
+    ]
+  },
+  {
+    "sha": "dbac4f3",
+    "date": "2026-10-08",
+    "status": "Added",
+    "message": "feat(providers): add Plugsky and ElectronHub speech support (#1441)",
+    "url": "https://github.com/tashfeenahmed/freellmapi/commit/dbac4f3c07ac06c18f2dbdd241e1125667f47982",
+    "model": "Plugsky, ElectronHub",
+    "models": [
+      "Plugsky",
+      "ElectronHub"
+    ]
+  },
+  {
+    "sha": "03663cc",
+    "date": "2026-10-07",
+    "status": "Added",
+    "message": "feat(providers): add Typhoon chat and transcription adapter (#1434)",
+    "url": "https://github.com/tashfeenahmed/freellmapi/commit/03663cc19b48210ab30deaca275893b5a03530a9",
+    "model": "Typhoon",
+    "models": [
+      "Typhoon"
+    ]
+  },
+  {
+    "sha": "716948f",
+    "date": "2026-10-03",
+    "status": "Added",
+    "message": "feat(providers): add Gizmo and BlockRun adapters for v0.13.4 (#1396)",
+    "url": "https://github.com/tashfeenahmed/freellmapi/commit/716948f20b12ec1c9b7c6fcebd22a3e7233cda1b",
+    "model": "Gizmo, BlockRun",
+    "models": [
+      "Gizmo",
+      "BlockRun"
+    ]
+  },
+  {
+    "sha": "076315a",
+    "date": "2026-09-29",
+    "status": "Added",
+    "message": "feat(providers): add catalog-managed LLMTR integration (#1366)",
+    "url": "https://github.com/tashfeenahmed/freellmapi/commit/076315a855edd9c22653f2b81dba49e4e1b2b0ec",
+    "model": "LLMTR",
+    "models": [
+      "LLMTR"
+    ]
+  },
+  {
+    "sha": "2dc97a5",
+    "date": "2026-09-24",
+    "status": "Added",
+    "message": "feat(providers): add Speka chat and embeddings (#1323)",
+    "url": "https://github.com/tashfeenahmed/freellmapi/commit/2dc97a56f4e7087754ac6655c15d15bc7e457bbd",
+    "model": "Speka",
+    "models": [
+      "Speka"
+    ]
+  },
+  {
+    "sha": "eadbeb5",
+    "date": "2026-09-22",
+    "status": "Added",
+    "message": "feat: add Moondream hosted vision provider (#1307)",
+    "url": "https://github.com/tashfeenahmed/freellmapi/commit/eadbeb5bfe948746bac117be078b67c50cd45886",
+    "model": "Moondream",
+    "models": [
+      "Moondream"
+    ]
+  },
+  {
+    "sha": "cf5067e",
+    "date": "2026-09-20",
+    "status": "Added",
+    "message": "feat(providers): add ACLIDE Responses adapter (#1273)",
+    "url": "https://github.com/tashfeenahmed/freellmapi/commit/cf5067eb39063cba90af6a9877acfb2c54365d19",
+    "model": "ACLIDE",
+    "models": [
+      "ACLIDE"
+    ]
+  },
+  {
+    "sha": "46de661",
+    "date": "2026-09-17",
+    "status": "Removed",
+    "message": "fix(providers): retire the OpenCode free roster and stop calling Reka free (#1202, #1249) (#1265)",
+    "url": "https://github.com/tashfeenahmed/freellmapi/commit/46de66184ffe83dd606cf42d9c5542861e41da6c",
+    "model": "OpenCode, Reka",
+    "models": [
+      "OpenCode",
+      "Reka"
+    ]
+  },
+  {
+    "sha": "bf5c778",
+    "date": "2026-09-15",
+    "status": "Added",
+    "message": "feat(providers): add Lucidity Composite, Api.Airforce, DreamPrompting, Waterfall and Logfare adapters (#1237)",
+    "url": "https://github.com/tashfeenahmed/freellmapi/commit/bf5c778392d413ca468355dc276fdcdfb8514506",
+    "model": "Lucidity, Airforce, DreamPrompting, Waterfall, Logfare",
+    "models": [
+      "Lucidity",
+      "Airforce",
+      "DreamPrompting",
+      "Waterfall",
+      "Logfare"
+    ]
+  }
+]
