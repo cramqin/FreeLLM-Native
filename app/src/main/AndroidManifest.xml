@@ -34,7 +34,7 @@
         android:theme="@style/Theme.FreeLLMAPIManager">
 
         <activity
-            android:name=".kotlin.MainActivity"
+            android:name=".MainActivity"
             android:exported="true"
             android:label="@string/app_name"
             android:windowSoftInputMode="adjustResize"
@@ -50,7 +50,7 @@
 
         <!-- FreeLLMAPI Foreground Server Service -->
         <service
-            android:name=".kotlin.server.FreeLLMServerService"
+            android:name=".server.FreeLLMServerService"
             android:exported="false"
             android:foregroundServiceType="specialUse">
             <property
@@ -60,7 +60,7 @@
 
         <!-- Quick Settings Tile Service -->
         <service
-            android:name=".kotlin.AppQuickTileService"
+            android:name=".AppQuickTileService"
             android:exported="true"
             android:icon="@drawable/ic_quick_tile"
             android:label="@string/quick_tile_label"
@@ -72,12 +72,12 @@
 
         <!-- Floating Runtime Monitor Overlay Service -->
         <service
-            android:name=".kotlin.overlay.FloatingWindowService"
+            android:name=".overlay.FloatingWindowService"
             android:exported="false" />
 
         <!-- Floating Runtime Monitor Quick Settings Tile -->
         <service
-            android:name=".kotlin.overlay.FloatingWindowTileService"
+            android:name=".overlay.FloatingWindowTileService"
             android:exported="true"
             android:icon="@drawable/ic_quick_tile_overlay"
             android:label="Floating HUD"
